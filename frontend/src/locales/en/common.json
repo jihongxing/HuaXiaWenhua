@@ -1,0 +1,693 @@
+{
+  "app": {
+    "title": "Chinese Folk Culture Heritage Platform",
+    "description": "Recording micro culture, preserving traditions"
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "map": "Map",
+    "calendar": "Solar Calendar",
+    "subscribe": "Subscribe",
+    "submit": "Submit",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "admin": "Admin",
+    "myEntries": "My Entries",
+    "myFavorites": "My Favorites",
+    "notifications": "Notifications",
+    "folkList": "Folk List"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "phone": "Phone",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "nickname": "Nickname",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "logoutSuccess": "Logged out",
+    "resetPassword": "Reset Password",
+    "sendResetEmail": "Send Reset Email",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "loginToComment": "Login to join the discussion",
+    "loginNow": "Login now",
+    "resetSuccess": "Password reset successful!",
+    "resetLinkInvalid": "Reset link is invalid or has expired.",
+    "loginRequired": "Login Required",
+    "loginToContribute": "Please login to contribute. Your contribution helps preserve Chinese folk culture.",
+    "loginTitle": "Login",
+    "loginSubtitle": "Welcome back, continue your cultural heritage journey",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Start your cultural heritage journey",
+    "rememberMe": "Remember me",
+    "loggingIn": "Logging in...",
+    "registering": "Registering...",
+    "loginFailed": "Login failed, please check your phone and password",
+    "registerFailed": "Registration failed, please try again later",
+    "passwordMismatch": "Passwords do not match",
+    "phonePlaceholder": "Enter phone number",
+    "passwordPlaceholder": "Enter password",
+    "confirmPasswordPlaceholder": "Enter password again",
+    "nicknamePlaceholder": "Enter nickname",
+    "passwordMinLength": "At least 6 characters",
+    "agreeTerms": "I have read and agree to",
+    "userAgreement": "User Agreement",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy",
+    "backToHome": "Back to Home",
+    "registerNow": "Register Now",
+    "loginNowLink": "Login Now",
+    "brandingTitle": "Preserve Folk Culture",
+    "brandingSubtitle": "Record every folk story, protect Chinese cultural roots",
+    "brandingFeature1": "Rich Folk Encyclopedia",
+    "brandingFeature1Desc": "Gathering folk culture knowledge from across China",
+    "brandingFeature2": "Regional Culture Map",
+    "brandingFeature2Desc": "Explore unique customs from different regions",
+    "brandingFeature3": "Community Platform",
+    "brandingFeature3Desc": "Everyone is a cultural inheritor",
+    "registerBrandingTitle": "Join Us",
+    "registerBrandingSubtitle": "Become a cultural inheritor, protect Chinese folk culture together",
+    "registerFeature1": "Record Folk Stories",
+    "registerFeature1Desc": "Share your folk culture knowledge",
+    "registerFeature2": "Community Interaction",
+    "registerFeature2Desc": "Exchange with other culture enthusiasts",
+    "registerFeature3": "Achievement Recognition",
+    "registerFeature3Desc": "More contributions, higher level",
+    "copyright": "© 2026 HuaXia Folk Culture Heritage Platform"
+  },
+  "entry": {
+    "title": "Title",
+    "summary": "Summary",
+    "solarTerm": "Solar Term",
+    "region": "Region",
+    "category": "Category",
+    "description": "Description",
+    "process": "Process",
+    "culturalMeaning": "Cultural Meaning",
+    "historicalOrigin": "Historical Origin",
+    "relatedLegends": "Related Legends",
+    "taboos": "Taboos",
+    "sources": "Sources",
+    "heritageStatus": "Heritage Status",
+    "viewCount": "Views",
+    "upvote": "Useful",
+    "downvote": "Not Useful",
+    "approvalRate": "Approval Rate",
+    "heatScore": "Heat Score",
+    "favorite": "Favorite",
+    "favorited": "Favorited",
+    "share": "Share",
+    "report": "Report",
+    "edit": "Edit",
+    "submit": "Submit",
+    "saveDraft": "Save Draft",
+    "createEntry": "Create Entry",
+    "editEntry": "Edit Entry",
+    "editSummary": "Edit Summary",
+    "aliases": "Aliases",
+    "alsoKnownAs": "Also known as",
+    "lunarDate": "Lunar Date",
+    "duration": "Duration",
+    "frequency": "Frequency",
+    "specificLocation": "Specific Location",
+    "lastHeldYear": "Last Held Year",
+    "participantScale": "Participant Scale",
+    "protectionLevel": "Protection Level",
+    "coverImage": "Cover Image",
+    "mediaGallery": "Photos & Videos",
+    "tags": "Tags",
+    "statistics": "Statistics",
+    "detailIntro": "Detailed Introduction",
+    "noDetailIntro": "No detailed introduction available",
+    "noCulturalMeaning": "No cultural meaning available",
+    "noHistoricalOrigin": "No historical origin available",
+    "comments": "Comments",
+    "loadingComments": "Loading comments...",
+    "iKnowThis": "I know this folk custom",
+    "contributor": "Contributor",
+    "contributions": "Contributions",
+    "items": "items",
+    "publishedAt": "Published on",
+    "notExist": "Entry does not exist or has been deleted",
+    "backToList": "Back to list",
+    "linkCopied": "Link copied",
+    "submitSuccess": "Submitted successfully, pending review",
+    "submitFailed": "Submission failed, please try again",
+    "updateSuccess": "Updated successfully, pending review",
+    "updateFailed": "Update failed, please try again",
+    "submitting": "Submitting...",
+    "submitEntry": "Submit Entry",
+    "submitNotice": "Submission Notice",
+    "submitNoticeDesc": "Your submission will enter the review queue and will be publicly displayed after approval. Please ensure the content is authentic, accurate, and respectful of folk culture."
+  },
+  "heritageStatus": {
+    "active": "Active",
+    "endangered": "Endangered",
+    "extinct": "Extinct",
+    "reviving": "Reviving",
+    "unknown": "Unknown"
+  },
+  "protectionLevel": {
+    "national": "National",
+    "provincial": "Provincial",
+    "city": "City",
+    "county": "County",
+    "none": "Not Rated"
+  },
+  "report": {
+    "title": "Report Content",
+    "reason": "Report Reason",
+    "selectReason": "Please select a reason",
+    "inaccurate": "Inaccurate content",
+    "inappropriate": "Inappropriate content",
+    "spam": "Spam",
+    "copyright": "Copyright violation",
+    "other": "Other",
+    "description": "Description (optional)",
+    "descPlaceholder": "Please describe the issue...",
+    "submitReport": "Submit Report",
+    "submitted": "Report submitted"
+  },
+  "search": {
+    "placeholder": "Search folk customs...",
+    "noResults": "No results found",
+    "filters": "Filters",
+    "sortBy": "Sort by",
+    "sortOptions": {
+      "heat": "Heat",
+      "approval": "Approval",
+      "newest": "Newest",
+      "views": "Views"
+    },
+    "clearFilters": "Clear Filters",
+    "found": "Found",
+    "records": "folk records",
+    "filterEnabled": "Enabled",
+    "solarTermFilter": "Solar term filter",
+    "regionFilter": "Region filter",
+    "categoryFilter": "Category filter",
+    "statusFilter": "Status filter",
+    "tryAdjust": "Try adjusting filters or search keywords",
+    "beFirstContributor": "Be the first contributor"
+  },
+  "comment": {
+    "placeholder": "Write your comment...",
+    "submit": "Post Comment",
+    "reply": "Reply",
+    "delete": "Delete",
+    "like": "Like",
+    "noComments": "No comments yet",
+    "beFirst": "Be the first to comment"
+  },
+  "user": {
+    "profile": "Profile",
+    "editProfile": "Edit Profile",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "bio": "Bio",
+    "noBio": "No bio yet",
+    "hometown": "Hometown",
+    "level": "Level",
+    "points": "Points",
+    "entryCount": "Entries",
+    "editCount": "Edits",
+    "joinDate": "Joined",
+    "myEntries": "My Entries",
+    "myFavorites": "My Favorites",
+    "notifications": "Notifications",
+    "allStatus": "All Status",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "revision": "Needs Revision",
+    "noEntries": "No entries yet",
+    "goContribute": "Contribute Now",
+    "noFavorites": "No favorites yet",
+    "goExplore": "Explore Now",
+    "noNotifications": "No notifications",
+    "markAllRead": "Mark All as Read"
+  },
+  "notification": {
+    "title": "Notifications",
+    "markAllRead": "Mark All Read",
+    "noNotifications": "No notifications",
+    "types": {
+      "entry_approved": "Entry Approved",
+      "entry_rejected": "Entry Rejected",
+      "entry_revision": "Entry Needs Revision",
+      "comment_reply": "Comment Reply",
+      "comment_like": "Comment Liked",
+      "system": "System Notification"
+    }
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "reviews": "Reviews",
+    "reports": "Reports",
+    "users": "Users",
+    "statistics": "Statistics",
+    "approve": "Approve",
+    "reject": "Reject",
+    "revision": "Request Revision",
+    "pending": "Pending",
+    "processed": "Processed",
+    "dismissed": "Dismissed"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "fontSize": "Font Size",
+    "themes": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "fontSizes": {
+      "small": "Small",
+      "normal": "Normal",
+      "large": "Large",
+      "xlarge": "Extra Large"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "more": "More",
+    "viewMore": "View More",
+    "back": "Back",
+    "submit": "Submit",
+    "success": "Success",
+    "failed": "Failed",
+    "search": "Search",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "close": "Close",
+    "next": "Next",
+    "prev": "Previous",
+    "upload": "Upload",
+    "uploading": "Uploading...",
+    "images": "Images",
+    "videos": "Videos",
+    "noData": "No data",
+    "contributeFolk": "Contribute Folk"
+  },
+  "stats": {
+    "entries": "Folk Entries",
+    "contributors": "Contributors",
+    "regions": "Regions Covered"
+  },
+  "home": {
+    "currentSolarTerm": "Current Solar Term",
+    "heroDesc": "Discover forgotten cultural memories around you, record unique folk customs down to the township level, and let every village's folk customs be remembered.",
+    "exploreBtn": "Explore",
+    "contributeBtn": "Contribute",
+    "mapShort": "Explore regional distribution",
+    "calendarShort": "View by solar terms",
+    "encyclopedia": "Folk Encyclopedia",
+    "encyclopediaShort": "Browse complete entries",
+    "hotEntries": "Hot Entries",
+    "hotEntriesDesc": "Most popular folk culture content this week",
+    "noEntries": "No hot entries yet",
+    "noEntriesDesc": "Be the first to record folk culture",
+    "beFirstContributor": "Be the first contributor",
+    "nearbyFolk": "Folk customs near you",
+    "nearbyFolkLocated": "'s folk customs",
+    "nearbyDesc": "Discover local folk culture in your area",
+    "nearbyDescDefault": "Explore diverse folk traditions across regions",
+    "aboutTitle": "About the Platform",
+    "aboutDesc": "The Chinese Folk Culture Heritage Platform is dedicated to recording micro folk customs across China, using the 24 solar terms as a timeline to connect folk customs nationwide.",
+    "feature1Title": "Focus on Micro",
+    "feature1Desc": "Record unique folk customs down to the township level",
+    "feature2Title": "Solar Terms Axis",
+    "feature2Desc": "Use 24 solar terms as timeline to connect folk activities",
+    "feature3Title": "Community Driven",
+    "feature3Desc": "Local people record local stories for authenticity",
+    "ctaTitle": "Preserve Folk Culture Together",
+    "ctaDesc": "Every folk custom deserves to be recorded, and every heritage deserves to be cherished. Join us to protect Chinese folk culture.",
+    "joinNow": "Join Now"
+  },
+  "calendar": {
+    "title": "Solar Calendar",
+    "solarTerms": "24 Solar Terms",
+    "lunarFestivals": "Lunar Festivals",
+    "relatedFolk": "Related Folk Customs",
+    "noRelatedFolk": "No related folk customs recorded",
+    "beFirstRecord": "Be the first to record"
+  },
+  "map": {
+    "title": "Folk Map",
+    "selectProvince": "Select a province to view folk customs",
+    "folkCount": "Folk count",
+    "viewAll": "View all"
+  },
+  "media": {
+    "uploadImage": "Upload photo/video",
+    "uploadFirst": "Upload first photo",
+    "noMedia": "No photos or videos",
+    "deleteConfirm": "Are you sure you want to delete this file?",
+    "uploadFailed": "Upload failed, please try again",
+    "uploader": "Uploaded by"
+  },
+  "participation": {
+    "participated": "I participated",
+    "witnessed": "I witnessed",
+    "heard": "I heard about it"
+  },
+  "footer": {
+    "about": "About",
+    "contact": "Contact",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "copyright": "© 2024 Chinese Folk Culture Heritage Platform",
+    "quickLinks": "Quick Links",
+    "help": "Help"
+  },
+  "about": {
+    "title": "About HuaXia Weiguan",
+    "subtitle": "A public welfare platform dedicated to recording and preserving Chinese folk culture",
+    "mission": {
+      "title": "Our Mission",
+      "content": "HuaXia Weiguan Folk Culture Heritage Platform is a public welfare cultural recording platform dedicated to discovering, documenting, and preserving micro folk cultures across China. We believe that every village and township has unique cultural memories worth recording and passing on. Through community collaboration, we aim to build a comprehensive, authentic, and continuously updated knowledge base of Chinese folk culture."
+    },
+    "features": {
+      "title": "Platform Features",
+      "encyclopedia": { "title": "Folk Encyclopedia", "desc": "Comprehensive collection of folk culture entries covering festivals, traditional crafts, folk beliefs, and more" },
+      "map": { "title": "Regional Distribution", "desc": "Visualize folk culture distribution through maps and explore cultural characteristics of different regions" },
+      "calendar": { "title": "Solar Term Calendar", "desc": "Use 24 solar terms as timeline to connect folk activities throughout the year" },
+      "community": { "title": "Community Collaboration", "desc": "Open contribution mechanism where everyone can become a recorder and inheritor of folk culture" },
+      "subscription": { "title": "Subscription Service", "desc": "Support RSS and iCal subscriptions to get updates on folk content you're interested in" },
+      "multilingual": { "title": "Multilingual Support", "desc": "Support Chinese, English, Spanish, French, and Hindi to share Chinese culture with the world" }
+    },
+    "values": {
+      "title": "Core Values",
+      "heritage": { "title": "Heritage", "desc": "Preserve cultural roots and let traditions continue in modern times" },
+      "openness": { "title": "Openness", "desc": "Open collaboration, everyone participates, build and share together" },
+      "accuracy": { "title": "Authenticity", "desc": "Respect facts and pursue content accuracy" },
+      "sustainability": { "title": "Sustainability", "desc": "Continuous updates to serve society long-term" }
+    },
+    "cta": {
+      "title": "Join Us",
+      "desc": "Every record is a protection of culture, every share is a contribution to heritage",
+      "register": "Register Now",
+      "explore": "Start Exploring"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions or suggestions? We'd love to hear from you",
+    "form": {
+      "title": "Send a Message",
+      "name": "Your Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "subject": "Subject",
+      "subjectPlaceholder": "Select a subject",
+      "subjects": {
+        "feedback": "Feature Suggestion",
+        "bug": "Bug Report",
+        "cooperation": "Cooperation Inquiry",
+        "other": "Other"
+      },
+      "message": "Message",
+      "messagePlaceholder": "Please describe your question or suggestion in detail...",
+      "submit": "Send Message",
+      "success": "Message Sent",
+      "successDesc": "Thank you for your feedback. We will reply as soon as possible"
+    },
+    "methods": {
+      "title": "Other Contact Methods",
+      "email": { "title": "Email", "desc": "Reply within 24 hours on business days" },
+      "wechat": { "title": "WeChat Official Account", "desc": "Follow for latest updates" },
+      "weibo": { "title": "Official Weibo", "desc": "Interactive communication platform" }
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": "How do I submit folk content?",
+      "a1": "After registering and logging in, click the 'Submit' button in the navigation bar and fill in the folk information form.",
+      "q2": "Do submissions need review?",
+      "a2": "Yes, all submissions need to be reviewed to ensure content accuracy and appropriateness.",
+      "q3": "How do I edit published content?",
+      "a3": "Click the 'Edit' button on the entry detail page. Edits also need to be reviewed.",
+      "q4": "Is the platform free?",
+      "a4": "Yes, HuaXia Weiguan is a public welfare platform and all features are completely free."
+    }
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last Updated",
+    "intro": "Welcome to HuaXia Weiguan Folk Culture Heritage Platform. Please read these terms carefully before using the platform. By using this platform, you agree to comply with these terms.",
+    "sections": {
+      "acceptance": {
+        "title": "Acceptance of Terms",
+        "content": "By accessing or using the HuaXia Weiguan platform, you confirm that you have read, understood, and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use this platform."
+      },
+      "services": {
+        "title": "Service Description",
+        "content": "HuaXia Weiguan is a public welfare folk culture recording and heritage platform that provides features such as browsing, submitting, commenting, and bookmarking folk content. We reserve the right to modify, suspend, or terminate services at any time."
+      },
+      "account": {
+        "title": "Account Responsibility",
+        "content": "You need to register an account to use certain features. You are responsible for:\n• Providing true and accurate registration information\n• Protecting account security and not sharing passwords\n• All activities under your account\n• Notifying us immediately if your account is compromised"
+      },
+      "content": {
+        "title": "User Content",
+        "content": "Content you post on the platform (including but not limited to text, images, videos) must:\n• Be true, accurate, and respectful of folk culture\n• Not infringe on others' intellectual property rights\n• Not contain illegal, harmful, obscene, violent, or inappropriate content\n• Not contain advertisements, spam, or malicious links"
+      },
+      "intellectual": {
+        "title": "Intellectual Property",
+        "content": "The platform's design, code, trademarks, etc. belong to HuaXia Weiguan. For original content posted by users, copyright belongs to the users, but users grant the platform a non-exclusive license to use for display, promotion, and archiving."
+      },
+      "prohibited": {
+        "title": "Prohibited Conduct",
+        "content": "When using this platform, you must not:\n• Post false or misleading information\n• Impersonate others or misrepresent identity\n• Interfere with normal platform operation\n• Attempt unauthorized access to systems\n• Collect other users' personal information\n• Engage in any illegal activities"
+      },
+      "disclaimer": {
+        "title": "Disclaimer",
+        "content": "Folk content on the platform is contributed by users. We do our best to review but do not guarantee complete accuracy. Users should judge the reliability of content themselves. We are not responsible for any losses caused by using platform content."
+      },
+      "termination": {
+        "title": "Account Termination",
+        "content": "If you violate these terms, we have the right to suspend or terminate your account and delete your posted content without prior notice. You may also request to cancel your account at any time."
+      },
+      "changes": {
+        "title": "Changes to Terms",
+        "content": "We may update these Terms of Service from time to time. Significant changes will be notified through platform announcements or email. Continued use of the platform indicates acceptance of the updated terms."
+      },
+      "contact": {
+        "title": "Contact Information",
+        "content": "If you have any questions about these terms, please contact us at:\nEmail: legal@folklore.cn"
+      }
+    },
+    "footer": "By using this platform, you confirm that you have read and agree to all the above terms."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last Updated",
+    "intro": "HuaXia Weiguan Folk Culture Heritage Platform (hereinafter referred to as 'we') values your privacy highly. This Privacy Policy explains how we collect, use, store, and protect your personal information.",
+    "dataTypesTitle": "Types of Information We Collect",
+    "dataTypes": {
+      "personal": "Personal Information",
+      "personalDesc": "Phone number, nickname, email provided during registration",
+      "device": "Device Information",
+      "deviceDesc": "Browser type, operating system, IP address, etc.",
+      "usage": "Usage Data",
+      "usageDesc": "Browsing history, search history, feature usage",
+      "content": "User Content",
+      "contentDesc": "Folk entries, comments, and other content you post"
+    },
+    "sections": {
+      "collection": {
+        "title": "Information Collection",
+        "content": "We collect information through:\n• Information you provide when registering\n• Data generated when you use platform features\n• Content and feedback you actively submit\n• Automatically collected technical information (such as cookies)"
+      },
+      "usage": {
+        "title": "Information Usage",
+        "content": "We use collected information to:\n• Provide and improve platform services\n• Personalize your experience\n• Send service notifications and updates\n• Analyze usage trends and optimize features\n• Prevent fraud and abuse"
+      },
+      "sharing": {
+        "title": "Information Sharing",
+        "content": "We do not sell your personal information. We may share only in the following cases:\n• With your explicit consent\n• Required by laws and regulations\n• Necessary to protect platform and user rights\n• Cooperation with service providers (bound by confidentiality agreements)"
+      },
+      "storage": {
+        "title": "Information Storage",
+        "content": "Your information is stored on secure servers located in China. We retain your information for the period necessary to fulfill the purposes of collection, unless a longer retention period is required by law."
+      },
+      "security": {
+        "title": "Information Security",
+        "content": "We take various security measures to protect your information:\n• Data transmission encryption (HTTPS)\n• Password encrypted storage\n• Access control\n• Regular security audits\n• Employee confidentiality training"
+      },
+      "rights": {
+        "title": "Your Rights",
+        "content": "Under applicable law, you have the following rights:\n• Access your personal information\n• Correct inaccurate information\n• Delete your account and data\n• Export your data\n• Withdraw consent\n• Complain to regulatory authorities"
+      },
+      "cookies": {
+        "title": "Cookie Usage",
+        "content": "We use cookies and similar technologies to:\n• Keep you logged in\n• Remember your preferences\n• Analyze platform usage\n• Provide personalized experience\n\nYou can manage cookies through browser settings."
+      },
+      "children": {
+        "title": "Children's Protection",
+        "content": "This platform is not intended for children under 14. If we discover that we have collected personal information from children, we will delete it immediately. If you are a parent and discover your child has provided information to us, please contact us."
+      },
+      "changes": {
+        "title": "Policy Changes",
+        "content": "We may update this Privacy Policy. Significant changes will be notified through platform announcements or email. We recommend you review this policy regularly."
+      },
+      "contact": {
+        "title": "Contact Us",
+        "content": "If you have any questions about this Privacy Policy or need to exercise your rights, please contact:\nEmail: privacy@folklore.cn"
+      }
+    },
+    "yourRights": {
+      "title": "Your Data Rights",
+      "desc": "We respect your control over personal data. You can exercise the following rights at any time",
+      "access": "Access Data",
+      "correct": "Correct Data",
+      "delete": "Delete Data",
+      "export": "Export Data",
+      "withdraw": "Withdraw Consent"
+    },
+    "footer": "If you have any privacy-related questions, please feel free to contact us."
+  },
+  "error": {
+    "notFound": "Page Not Found",
+    "unauthorized": "Please Login",
+    "forbidden": "Access Denied",
+    "serverError": "Server Error",
+    "networkError": "Network Error"
+  },
+  "filter": {
+    "sortBy": "Sort",
+    "sortByHeat": "Most Popular",
+    "sortByNewest": "Newest",
+    "sortByApproval": "Approval Rate"
+  },
+  "contribute": {
+    "heroSubtitle": "Record hometown folk customs, inherit Chinese culture",
+    "steps": {
+      "basicInfo": "Basic Info",
+      "timeLocation": "Time & Location",
+      "detailContent": "Details",
+      "previewSubmit": "Preview & Submit"
+    },
+    "basicInfoTitle": "Basic Information",
+    "folkName": "Folk Custom Name",
+    "folkNamePlaceholder": "Enter folk custom name, e.g.: Dragon Boat Racing",
+    "aliases": "Aliases (Optional)",
+    "aliasesPlaceholder": "Separate multiple aliases with commas",
+    "category": "Category",
+    "selectCategory": "Select a category",
+    "summary": "Summary",
+    "summaryPlaceholder": "Brief description of this folk custom (within 100 characters)",
+    "timeLocationTitle": "Time & Location",
+    "regionSelection": "Region Selection",
+    "province": "Province/Region",
+    "selectProvince": "Select province",
+    "city": "City/Prefecture",
+    "selectCity": "Select city",
+    "county": "District/County",
+    "selectCounty": "Select county",
+    "specificLocation": "Specific Location (Optional)",
+    "specificLocationPlaceholder": "e.g.: XX Village, XX Temple, XX Square",
+    "timeInfo": "Time Information",
+    "solarTerm": "Solar Term",
+    "selectSolarTerm": "Select solar term",
+    "lunarDate": "Lunar Date",
+    "lunarDatePlaceholder": "e.g.: 1st of 1st month, 5th of 5th month",
+    "duration": "Duration",
+    "durationPlaceholder": "e.g.: 3 days, one week",
+    "frequency": "Frequency",
+    "frequencyPlaceholder": "e.g.: Once a year, every three years",
+    "detailContentTitle": "Detailed Content",
+    "description": "Detailed Description",
+    "descriptionPlaceholder": "Describe the content, process, and participation methods of this folk custom",
+    "culturalMeaning": "Cultural Significance",
+    "culturalMeaningPlaceholder": "The cultural connotation and significance of this folk custom",
+    "historicalOrigin": "Historical Origin",
+    "historicalOriginPlaceholder": "The origin and historical development of this folk custom",
+    "relatedLegends": "Related Legends",
+    "relatedLegendsPlaceholder": "Folk legends or stories related to this custom",
+    "taboos": "Taboos",
+    "taboosPlaceholder": "Taboos to note when participating in this folk custom",
+    "heritageStatusSection": "Heritage Status",
+    "heritageStatus": "Heritage Status",
+    "selectStatus": "Select status",
+    "statusActive": "Active Heritage",
+    "statusEndangered": "Endangered",
+    "statusReviving": "Reviving",
+    "statusExtinct": "Extinct",
+    "protectionLevel": "Protection Level",
+    "selectLevel": "Select level",
+    "levelNational": "National Intangible Heritage",
+    "levelProvincial": "Provincial Intangible Heritage",
+    "levelMunicipal": "Municipal Intangible Heritage",
+    "levelCounty": "County Intangible Heritage",
+    "levelNone": "No Protection",
+    "lastHeldYear": "Last Held Year",
+    "lastHeldYearPlaceholder": "e.g.: 2024",
+    "participantScale": "Participant Scale",
+    "participantScalePlaceholder": "e.g.: Hundreds, tens of thousands",
+    "tags": "Tags",
+    "tagsPlaceholder": "Separate multiple tags with commas",
+    "previewTitle": "Preview & Submit",
+    "previewAliases": "Aliases",
+    "nextStep": "Next",
+    "prevStep": "Previous",
+    "required": "*"
+  },
+  "subscription": {
+    "title": "Subscription Center",
+    "description": "Subscribe to folk content you're interested in and get updates",
+    "loginToSubscribe": "Please login to use the subscription feature and get updates on folk content you're interested in.",
+    "selectType": "Select Subscription Type",
+    "feed": "Feed",
+    "calendar": "Calendar",
+    "rssDesc": "Get latest content in your RSS reader",
+    "icalDesc": "Sync folk events to your calendar",
+    "selectScope": "Select Subscription Scope",
+    "filters": {
+      "latest": "Latest Updates",
+      "hot": "Hot Folk Customs",
+      "region": "By Region",
+      "solarTerm": "By Solar Term",
+      "category": "By Category"
+    },
+    "selectProvince": "Select Province",
+    "allCities": "All Cities",
+    "selectSolarTerm": "Select Solar Term",
+    "selectCategory": "Select Category",
+    "yourLink": "Your Subscription Link",
+    "copy": "Copy",
+    "copied": "Copied",
+    "linkCopied": "Link copied to clipboard",
+    "howToUse": "How to Use",
+    "rssInstructions": "Copy the link above and paste it into your favorite RSS reader:",
+    "icalInstructions": "Copy the link above and add it to your calendar app:",
+    "addToCalendar": "Add to Calendar",
+    "downloadIcs": "Download Calendar File",
+    "subscribeRegion": "Subscribe to Region Calendar",
+    "subscribeSolarTerm": "Subscribe to Solar Term Calendar"
+  }
+}

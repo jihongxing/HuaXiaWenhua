@@ -1,0 +1,693 @@
+{
+  "app": {
+    "title": "华夏微观民俗文化传承平台",
+    "description": "记录微观文化，传承中华传统"
+  },
+  "nav": {
+    "home": "首页",
+    "explore": "探索",
+    "map": "地图",
+    "calendar": "节气日历",
+    "subscribe": "订阅",
+    "submit": "投稿",
+    "login": "登录",
+    "register": "注册",
+    "profile": "个人中心",
+    "settings": "设置",
+    "logout": "退出登录",
+    "admin": "管理后台",
+    "myEntries": "我的投稿",
+    "myFavorites": "我的收藏",
+    "notifications": "消息通知",
+    "folkList": "民俗列表"
+  },
+  "auth": {
+    "login": "登录",
+    "register": "注册",
+    "email": "邮箱",
+    "phone": "手机号",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "nickname": "昵称",
+    "forgotPassword": "忘记密码？",
+    "noAccount": "还没有账号？",
+    "hasAccount": "已有账号？",
+    "loginSuccess": "登录成功",
+    "registerSuccess": "注册成功",
+    "logoutSuccess": "已退出登录",
+    "resetPassword": "重置密码",
+    "sendResetEmail": "发送重置邮件",
+    "newPassword": "新密码",
+    "confirmNewPassword": "确认新密码",
+    "loginToComment": "登录后参与讨论",
+    "loginNow": "立即登录",
+    "resetSuccess": "密码重置成功！",
+    "resetLinkInvalid": "重置密码链接无效或已过期。",
+    "loginRequired": "需要登录",
+    "loginToContribute": "请先登录后再投稿，您的贡献将帮助传承中华民俗文化。",
+    "loginTitle": "登录",
+    "loginSubtitle": "欢迎回来，继续您的文化传承之旅",
+    "registerTitle": "注册账号",
+    "registerSubtitle": "开启您的文化传承之旅",
+    "rememberMe": "记住我",
+    "loggingIn": "登录中...",
+    "registering": "注册中...",
+    "loginFailed": "登录失败，请检查手机号和密码",
+    "registerFailed": "注册失败，请稍后重试",
+    "passwordMismatch": "两次输入的密码不一致",
+    "phonePlaceholder": "请输入手机号",
+    "passwordPlaceholder": "请输入密码",
+    "confirmPasswordPlaceholder": "请再次输入密码",
+    "nicknamePlaceholder": "请输入昵称",
+    "passwordMinLength": "至少6位字符",
+    "agreeTerms": "我已阅读并同意",
+    "userAgreement": "用户协议",
+    "and": "和",
+    "privacyPolicy": "隐私政策",
+    "backToHome": "返回首页",
+    "registerNow": "立即注册",
+    "loginNowLink": "立即登录",
+    "brandingTitle": "传承民俗文化",
+    "brandingSubtitle": "记录每一个民俗故事，守护中华文化根脉",
+    "brandingFeature1": "丰富的民俗百科",
+    "brandingFeature1Desc": "汇聚全国各地民俗文化知识",
+    "brandingFeature2": "地域文化地图",
+    "brandingFeature2Desc": "探索不同地区的独特民俗",
+    "brandingFeature3": "共建共享平台",
+    "brandingFeature3Desc": "人人都是文化传承者",
+    "registerBrandingTitle": "加入我们",
+    "registerBrandingSubtitle": "成为文化传承者，一起守护中华民俗文化",
+    "registerFeature1": "记录民俗故事",
+    "registerFeature1Desc": "分享您了解的民俗文化知识",
+    "registerFeature2": "参与社区互动",
+    "registerFeature2Desc": "与其他文化爱好者交流讨论",
+    "registerFeature3": "获得成就认可",
+    "registerFeature3Desc": "贡献越多，等级越高",
+    "copyright": "© 2026 华夏微观民俗传承平台"
+  },
+  "entry": {
+    "title": "标题",
+    "summary": "简介",
+    "solarTerm": "节气",
+    "region": "地域",
+    "category": "分类",
+    "description": "详细描述",
+    "process": "活动流程",
+    "culturalMeaning": "文化意义",
+    "historicalOrigin": "历史渊源",
+    "relatedLegends": "相关传说",
+    "taboos": "禁忌事项",
+    "sources": "资料来源",
+    "heritageStatus": "传承状态",
+    "viewCount": "浏览量",
+    "upvote": "有用",
+    "downvote": "无用",
+    "approvalRate": "支持率",
+    "heatScore": "热度",
+    "favorite": "收藏",
+    "favorited": "已收藏",
+    "share": "分享",
+    "report": "举报",
+    "edit": "编辑",
+    "submit": "提交",
+    "saveDraft": "保存草稿",
+    "createEntry": "创建条目",
+    "editEntry": "编辑条目",
+    "editSummary": "编辑说明",
+    "aliases": "别名",
+    "alsoKnownAs": "又称",
+    "lunarDate": "农历日期",
+    "duration": "持续时间",
+    "frequency": "举办频率",
+    "specificLocation": "具体地点",
+    "lastHeldYear": "最近举办年份",
+    "participantScale": "参与规模",
+    "protectionLevel": "保护级别",
+    "coverImage": "封面图片",
+    "mediaGallery": "图片与视频",
+    "tags": "标签",
+    "statistics": "数据统计",
+    "detailIntro": "详细介绍",
+    "noDetailIntro": "暂无详细介绍",
+    "noCulturalMeaning": "暂无文化内涵介绍",
+    "noHistoricalOrigin": "暂无历史渊源介绍",
+    "comments": "评论讨论",
+    "loadingComments": "加载评论中...",
+    "iKnowThis": "我了解这个民俗",
+    "contributor": "贡献者",
+    "contributions": "贡献",
+    "items": "条",
+    "publishedAt": "发布于",
+    "notExist": "条目不存在或已被删除",
+    "backToList": "返回列表",
+    "linkCopied": "链接已复制",
+    "submitSuccess": "投稿成功，等待审核",
+    "submitFailed": "投稿失败，请稍后重试",
+    "updateSuccess": "更新成功，等待审核",
+    "updateFailed": "更新失败，请稍后重试",
+    "submitting": "提交中...",
+    "submitEntry": "提交投稿",
+    "submitNotice": "提交须知",
+    "submitNoticeDesc": "您的投稿将进入审核队列，审核通过后将公开展示。请确保内容真实、准确，尊重民俗文化。"
+  },
+  "heritageStatus": {
+    "active": "活跃传承",
+    "endangered": "濒危",
+    "extinct": "已消亡",
+    "reviving": "复兴中",
+    "unknown": "未知"
+  },
+  "protectionLevel": {
+    "national": "国家级",
+    "provincial": "省级",
+    "city": "市级",
+    "county": "县级",
+    "none": "未定级"
+  },
+  "report": {
+    "title": "举报内容",
+    "reason": "举报原因",
+    "selectReason": "请选择举报原因",
+    "inaccurate": "内容不准确",
+    "inappropriate": "内容不当",
+    "spam": "垃圾信息",
+    "copyright": "侵权内容",
+    "other": "其他原因",
+    "description": "详细说明（可选）",
+    "descPlaceholder": "请描述具体问题...",
+    "submitReport": "提交举报",
+    "submitted": "举报已提交"
+  },
+  "search": {
+    "placeholder": "搜索民俗条目...",
+    "noResults": "未找到相关结果",
+    "filters": "筛选",
+    "sortBy": "排序",
+    "sortOptions": {
+      "heat": "热度",
+      "approval": "认可度",
+      "newest": "最新",
+      "views": "浏览量"
+    },
+    "clearFilters": "清除筛选",
+    "found": "共找到",
+    "records": "条民俗记录",
+    "filterEnabled": "已启用",
+    "solarTermFilter": "节气筛选",
+    "regionFilter": "地区筛选",
+    "categoryFilter": "分类筛选",
+    "statusFilter": "状态筛选",
+    "tryAdjust": "尝试调整筛选条件或搜索关键词",
+    "beFirstContributor": "成为第一个贡献者"
+  },
+  "comment": {
+    "placeholder": "写下你的评论...",
+    "submit": "发表评论",
+    "reply": "回复",
+    "delete": "删除",
+    "like": "点赞",
+    "noComments": "暂无评论",
+    "beFirst": "成为第一个评论的人"
+  },
+  "user": {
+    "profile": "个人资料",
+    "editProfile": "编辑资料",
+    "changePassword": "修改密码",
+    "currentPassword": "当前密码",
+    "newPassword": "新密码",
+    "confirmPassword": "确认密码",
+    "bio": "个人简介",
+    "noBio": "暂无简介",
+    "hometown": "家乡",
+    "level": "等级",
+    "points": "积分",
+    "entryCount": "投稿数",
+    "editCount": "编辑数",
+    "joinDate": "注册时间",
+    "myEntries": "我的投稿",
+    "myFavorites": "我的收藏",
+    "notifications": "消息通知",
+    "allStatus": "全部状态",
+    "pending": "待审核",
+    "approved": "已通过",
+    "rejected": "已拒绝",
+    "revision": "待修改",
+    "noEntries": "暂无投稿",
+    "goContribute": "去投稿",
+    "noFavorites": "暂无收藏",
+    "goExplore": "去探索",
+    "noNotifications": "暂无通知",
+    "markAllRead": "全部标为已读"
+  },
+  "notification": {
+    "title": "消息通知",
+    "markAllRead": "全部已读",
+    "noNotifications": "暂无通知",
+    "types": {
+      "entry_approved": "条目审核通过",
+      "entry_rejected": "条目审核未通过",
+      "entry_revision": "条目需要修改",
+      "comment_reply": "评论回复",
+      "comment_like": "评论被点赞",
+      "system": "系统通知"
+    }
+  },
+  "admin": {
+    "dashboard": "数据概览",
+    "reviews": "内容审核",
+    "reports": "举报管理",
+    "users": "用户管理",
+    "statistics": "统计数据",
+    "approve": "通过",
+    "reject": "拒绝",
+    "revision": "退回修改",
+    "pending": "待处理",
+    "processed": "已处理",
+    "dismissed": "已驳回"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "theme": "主题",
+    "fontSize": "字号",
+    "themes": {
+      "light": "亮色",
+      "dark": "暗色",
+      "system": "跟随系统"
+    },
+    "fontSizes": {
+      "small": "小",
+      "normal": "标准",
+      "large": "大",
+      "xlarge": "超大"
+    }
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出错了",
+    "retry": "重试",
+    "confirm": "确认",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "view": "查看",
+    "more": "更多",
+    "viewMore": "查看更多",
+    "back": "返回",
+    "submit": "提交",
+    "success": "成功",
+    "failed": "失败",
+    "search": "搜索",
+    "all": "全部",
+    "none": "无",
+    "yes": "是",
+    "no": "否",
+    "close": "关闭",
+    "next": "下一页",
+    "prev": "上一页",
+    "upload": "上传",
+    "uploading": "上传中...",
+    "images": "图片",
+    "videos": "视频",
+    "noData": "暂无数据",
+    "contributeFolk": "贡献民俗"
+  },
+  "stats": {
+    "entries": "民俗条目",
+    "contributors": "贡献者",
+    "regions": "覆盖地区"
+  },
+  "home": {
+    "currentSolarTerm": "当前节气",
+    "heroDesc": "发现身边被遗忘的文化记忆，记录到乡镇级别的独特民俗，让每一个村庄的民俗都被记住。",
+    "exploreBtn": "探索民俗",
+    "contributeBtn": "贡献内容",
+    "mapShort": "探索各地民俗分布",
+    "calendarShort": "按节气查看民俗",
+    "encyclopedia": "民俗百科",
+    "encyclopediaShort": "浏览完整条目库",
+    "hotEntries": "热门民俗",
+    "hotEntriesDesc": "本周最受关注的民俗文化内容",
+    "noEntries": "暂无热门条目",
+    "noEntriesDesc": "成为第一个记录民俗文化的人",
+    "beFirstContributor": "成为第一个贡献者",
+    "nearbyFolk": "你身边的民俗",
+    "nearbyFolkLocated": "的民俗",
+    "nearbyDesc": "发现你所在地区的特色民俗文化",
+    "nearbyDescDefault": "探索各地丰富多彩的民俗传统",
+    "aboutTitle": "关于平台",
+    "aboutDesc": "华夏微观民俗文化传承平台致力于记录中国各地微观民俗文化，以二十四节气为时间线索，串联全国民俗，让本地人记录本地事。",
+    "feature1Title": "聚焦微观",
+    "feature1Desc": "记录到乡镇级别的独特民俗，发现身边的文化宝藏",
+    "feature2Title": "节气为轴",
+    "feature2Desc": "以二十四节气为时间线索，串联全国各地民俗活动",
+    "feature3Title": "社区驱动",
+    "feature3Desc": "本地人记录本地事，保证内容的真实性和持续更新",
+    "ctaTitle": "一起传承民俗文化",
+    "ctaDesc": "每一个民俗都值得被记录，每一份传承都值得被珍视。加入我们，一起守护中华民俗文化。",
+    "joinNow": "立即加入"
+  },
+  "calendar": {
+    "title": "节气日历",
+    "solarTerms": "二十四节气",
+    "lunarFestivals": "农历节日",
+    "relatedFolk": "相关民俗",
+    "noRelatedFolk": "暂无相关民俗记录",
+    "beFirstRecord": "成为第一个记录者"
+  },
+  "map": {
+    "title": "民俗地图",
+    "selectProvince": "选择省份查看民俗",
+    "folkCount": "民俗数量",
+    "viewAll": "查看全部"
+  },
+  "media": {
+    "uploadImage": "上传图片/视频",
+    "uploadFirst": "上传第一张图片",
+    "noMedia": "暂无图片或视频",
+    "deleteConfirm": "确定要删除这个文件吗？",
+    "uploadFailed": "上传失败，请重试",
+    "uploader": "上传者"
+  },
+  "participation": {
+    "participated": "我亲身参与过",
+    "witnessed": "我亲眼见过",
+    "heard": "我听说过"
+  },
+  "footer": {
+    "about": "关于我们",
+    "contact": "联系我们",
+    "terms": "使用条款",
+    "privacy": "隐私政策",
+    "copyright": "© 2024 华夏微观民俗文化传承平台",
+    "quickLinks": "快速链接",
+    "help": "帮助"
+  },
+  "about": {
+    "title": "关于华夏微观",
+    "subtitle": "致力于记录和传承中华民俗文化的公益平台",
+    "mission": {
+      "title": "我们的使命",
+      "content": "华夏微观民俗文化传承平台是一个公益性质的文化记录平台，致力于发掘、记录和传承中国各地的微观民俗文化。我们相信，每一个村庄、每一个乡镇都有独特的文化记忆值得被记录和传承。通过社区协作的方式，让本地人记录本地事，我们希望构建一个全面、真实、持续更新的中华民俗文化知识库。"
+    },
+    "features": {
+      "title": "平台特色",
+      "encyclopedia": { "title": "民俗百科", "desc": "收录全国各地民俗文化条目，涵盖节日习俗、传统技艺、民间信仰等多个类别" },
+      "map": { "title": "地域分布", "desc": "通过地图可视化展示民俗文化的地域分布，探索不同地区的文化特色" },
+      "calendar": { "title": "节气日历", "desc": "以二十四节气为时间线索，串联全年民俗活动，不错过每一个传统节日" },
+      "community": { "title": "社区协作", "desc": "开放的内容贡献机制，人人都可以成为民俗文化的记录者和传承者" },
+      "subscription": { "title": "订阅服务", "desc": "支持 RSS 和 iCal 订阅，随时获取感兴趣的民俗内容更新" },
+      "multilingual": { "title": "多语言支持", "desc": "支持中文、英语、西班牙语、法语、印地语五种语言，让世界了解中华文化" }
+    },
+    "values": {
+      "title": "核心价值观",
+      "heritage": { "title": "传承", "desc": "守护文化根脉，让传统在现代延续" },
+      "openness": { "title": "开放", "desc": "开放协作，人人参与，共建共享" },
+      "accuracy": { "title": "真实", "desc": "尊重事实，追求内容的准确性" },
+      "sustainability": { "title": "可持续", "desc": "持续更新，让平台长久服务社会" }
+    },
+    "cta": {
+      "title": "加入我们",
+      "desc": "每一份记录都是对文化的守护，每一次分享都是对传承的贡献",
+      "register": "立即注册",
+      "explore": "开始探索"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "有任何问题或建议？我们很乐意听取您的意见",
+    "form": {
+      "title": "发送消息",
+      "name": "您的姓名",
+      "namePlaceholder": "请输入您的姓名",
+      "email": "电子邮箱",
+      "emailPlaceholder": "请输入您的邮箱",
+      "subject": "主题",
+      "subjectPlaceholder": "请选择主题",
+      "subjects": {
+        "feedback": "功能建议",
+        "bug": "问题反馈",
+        "cooperation": "合作咨询",
+        "other": "其他"
+      },
+      "message": "消息内容",
+      "messagePlaceholder": "请详细描述您的问题或建议...",
+      "submit": "发送消息",
+      "success": "消息已发送",
+      "successDesc": "感谢您的反馈，我们会尽快回复您"
+    },
+    "methods": {
+      "title": "其他联系方式",
+      "email": { "title": "电子邮件", "desc": "工作日 24 小时内回复" },
+      "wechat": { "title": "微信公众号", "desc": "关注获取最新动态" },
+      "weibo": { "title": "官方微博", "desc": "互动交流平台" }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": "如何投稿民俗内容？",
+      "a1": "注册登录后，点击导航栏的「投稿」按钮，按照表单填写民俗信息即可提交。",
+      "q2": "投稿需要审核吗？",
+      "a2": "是的，所有投稿都需要经过审核，以确保内容的准确性和适当性。",
+      "q3": "如何修改已发布的内容？",
+      "a3": "在条目详情页点击「编辑」按钮，提交修改后同样需要审核。",
+      "q4": "平台是免费的吗？",
+      "a4": "是的，华夏微观是一个公益平台，所有功能完全免费使用。"
+    }
+  },
+  "terms": {
+    "title": "使用条款",
+    "lastUpdated": "最后更新",
+    "intro": "欢迎使用华夏微观民俗文化传承平台。在使用本平台之前，请仔细阅读以下使用条款。使用本平台即表示您同意遵守这些条款。",
+    "sections": {
+      "acceptance": {
+        "title": "条款接受",
+        "content": "通过访问或使用华夏微观平台，您确认已阅读、理解并同意受本使用条款的约束。如果您不同意这些条款，请勿使用本平台。"
+      },
+      "services": {
+        "title": "服务说明",
+        "content": "华夏微观是一个公益性质的民俗文化记录和传承平台，提供民俗内容浏览、投稿、评论、收藏等功能。我们保留随时修改、暂停或终止服务的权利。"
+      },
+      "account": {
+        "title": "账户责任",
+        "content": "您需要注册账户才能使用部分功能。您有责任：\n• 提供真实、准确的注册信息\n• 保护账户安全，不与他人共享密码\n• 对账户下的所有活动负责\n• 发现账户被盗用时立即通知我们"
+      },
+      "content": {
+        "title": "用户内容",
+        "content": "您在平台上发布的内容（包括但不限于文字、图片、视频）必须：\n• 真实、准确，尊重民俗文化\n• 不侵犯他人知识产权\n• 不包含违法、有害、淫秽、暴力等不当内容\n• 不包含广告、垃圾信息或恶意链接"
+      },
+      "intellectual": {
+        "title": "知识产权",
+        "content": "平台的设计、代码、商标等归华夏微观所有。用户发布的原创内容，版权归用户所有，但用户授予平台非独占的使用许可，用于展示、推广和存档。"
+      },
+      "prohibited": {
+        "title": "禁止行为",
+        "content": "使用本平台时，您不得：\n• 发布虚假、误导性信息\n• 冒充他人或虚假陈述身份\n• 干扰平台正常运行\n• 尝试未授权访问系统\n• 收集其他用户个人信息\n• 进行任何违法活动"
+      },
+      "disclaimer": {
+        "title": "免责声明",
+        "content": "平台上的民俗内容由用户贡献，我们尽力审核但不保证完全准确。用户应自行判断内容的可靠性。对于因使用本平台内容造成的任何损失，我们不承担责任。"
+      },
+      "termination": {
+        "title": "账户终止",
+        "content": "如果您违反本条款，我们有权暂停或终止您的账户，删除您发布的内容，且无需事先通知。您也可以随时申请注销账户。"
+      },
+      "changes": {
+        "title": "条款变更",
+        "content": "我们可能会不时更新本使用条款。重大变更将通过平台公告或邮件通知。继续使用平台即表示您接受更新后的条款。"
+      },
+      "contact": {
+        "title": "联系方式",
+        "content": "如对本条款有任何疑问，请通过以下方式联系我们：\n邮箱：legal@folklore.cn"
+      }
+    },
+    "footer": "使用本平台即表示您已阅读并同意以上所有条款。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lastUpdated": "最后更新",
+    "intro": "华夏微观民俗文化传承平台（以下简称「我们」）非常重视您的隐私。本隐私政策说明我们如何收集、使用、存储和保护您的个人信息。",
+    "dataTypesTitle": "我们收集的信息类型",
+    "dataTypes": {
+      "personal": "个人信息",
+      "personalDesc": "注册时提供的手机号、昵称、邮箱等",
+      "device": "设备信息",
+      "deviceDesc": "浏览器类型、操作系统、IP地址等",
+      "usage": "使用数据",
+      "usageDesc": "浏览记录、搜索历史、功能使用情况",
+      "content": "用户内容",
+      "contentDesc": "您发布的民俗条目、评论等内容"
+    },
+    "sections": {
+      "collection": {
+        "title": "信息收集",
+        "content": "我们通过以下方式收集信息：\n• 您注册账户时提供的信息\n• 您使用平台功能时产生的数据\n• 您主动提交的内容和反馈\n• 自动收集的技术信息（如 Cookie）"
+      },
+      "usage": {
+        "title": "信息使用",
+        "content": "我们使用收集的信息用于：\n• 提供和改进平台服务\n• 个性化您的使用体验\n• 发送服务通知和更新\n• 分析使用趋势，优化功能\n• 防止欺诈和滥用行为"
+      },
+      "sharing": {
+        "title": "信息共享",
+        "content": "我们不会出售您的个人信息。仅在以下情况下可能共享：\n• 经您明确同意\n• 法律法规要求\n• 保护平台和用户权益所必需\n• 与服务提供商合作（受保密协议约束）"
+      },
+      "storage": {
+        "title": "信息存储",
+        "content": "您的信息存储在位于中国境内的安全服务器上。我们会在实现收集目的所需的期限内保留您的信息，除非法律要求更长的保留期限。"
+      },
+      "security": {
+        "title": "信息安全",
+        "content": "我们采取多种安全措施保护您的信息：\n• 数据传输加密（HTTPS）\n• 密码加密存储\n• 访问权限控制\n• 定期安全审计\n• 员工保密培训"
+      },
+      "rights": {
+        "title": "您的权利",
+        "content": "根据适用法律，您享有以下权利：\n• 访问您的个人信息\n• 更正不准确的信息\n• 删除您的账户和数据\n• 导出您的数据\n• 撤回同意\n• 投诉至监管机构"
+      },
+      "cookies": {
+        "title": "Cookie 使用",
+        "content": "我们使用 Cookie 和类似技术来：\n• 保持您的登录状态\n• 记住您的偏好设置\n• 分析平台使用情况\n• 提供个性化体验\n\n您可以通过浏览器设置管理 Cookie。"
+      },
+      "children": {
+        "title": "未成年人保护",
+        "content": "本平台不面向 14 岁以下儿童。如果我们发现收集了儿童的个人信息，将立即删除。如果您是家长并发现孩子向我们提供了信息，请联系我们。"
+      },
+      "changes": {
+        "title": "政策变更",
+        "content": "我们可能会更新本隐私政策。重大变更将通过平台公告或邮件通知。建议您定期查看本政策。"
+      },
+      "contact": {
+        "title": "联系我们",
+        "content": "如对本隐私政策有任何疑问或需要行使您的权利，请联系：\n邮箱：privacy@folklore.cn"
+      }
+    },
+    "yourRights": {
+      "title": "您的数据权利",
+      "desc": "我们尊重您对个人数据的控制权，您可以随时行使以下权利",
+      "access": "访问数据",
+      "correct": "更正数据",
+      "delete": "删除数据",
+      "export": "导出数据",
+      "withdraw": "撤回同意"
+    },
+    "footer": "如有任何隐私相关问题，请随时联系我们。"
+  },
+  "error": {
+    "notFound": "页面不存在",
+    "unauthorized": "请先登录",
+    "forbidden": "没有权限",
+    "serverError": "服务器错误",
+    "networkError": "网络错误"
+  },
+  "filter": {
+    "sortBy": "排序",
+    "sortByHeat": "热度优先",
+    "sortByNewest": "最新发布",
+    "sortByApproval": "认可度"
+  },
+  "contribute": {
+    "heroSubtitle": "记录家乡民俗，传承中华文化",
+    "steps": {
+      "basicInfo": "基础信息",
+      "timeLocation": "时间地点",
+      "detailContent": "详细内容",
+      "previewSubmit": "预览提交"
+    },
+    "basicInfoTitle": "基础信息",
+    "folkName": "民俗名称",
+    "folkNamePlaceholder": "请输入民俗名称，如：端午赛龙舟",
+    "aliases": "别名（可选）",
+    "aliasesPlaceholder": "多个别名用顿号分隔，如：龙舟竞渡、划龙船",
+    "category": "分类",
+    "selectCategory": "请选择分类",
+    "summary": "简介",
+    "summaryPlaceholder": "简要描述这个民俗（100字以内）",
+    "timeLocationTitle": "时间与地点",
+    "regionSelection": "地区选择",
+    "province": "省/自治区/直辖市",
+    "selectProvince": "请选择省份",
+    "city": "市/地区",
+    "selectCity": "请选择城市",
+    "county": "区/县",
+    "selectCounty": "请选择区县",
+    "specificLocation": "具体地点（可选，如乡镇/街道/村庄）",
+    "specificLocationPlaceholder": "如：XX村、XX庙、XX广场",
+    "timeInfo": "时间信息",
+    "solarTerm": "关联节气",
+    "selectSolarTerm": "请选择节气",
+    "lunarDate": "农历日期",
+    "lunarDatePlaceholder": "如：正月初一、五月初五",
+    "duration": "持续时间",
+    "durationPlaceholder": "如：3天、一周",
+    "frequency": "举办频率",
+    "frequencyPlaceholder": "如：每年一次、每三年一次",
+    "detailContentTitle": "详细内容",
+    "description": "详细描述",
+    "descriptionPlaceholder": "详细描述这个民俗的内容、过程、参与方式等",
+    "culturalMeaning": "文化意义",
+    "culturalMeaningPlaceholder": "这个民俗的文化内涵和意义",
+    "historicalOrigin": "历史渊源",
+    "historicalOriginPlaceholder": "这个民俗的起源和历史发展",
+    "relatedLegends": "相关传说",
+    "relatedLegendsPlaceholder": "与这个民俗相关的民间传说或故事",
+    "taboos": "禁忌事项",
+    "taboosPlaceholder": "参与这个民俗时需要注意的禁忌",
+    "heritageStatusSection": "传承状态",
+    "heritageStatus": "传承状态",
+    "selectStatus": "请选择状态",
+    "statusActive": "活跃传承",
+    "statusEndangered": "濒危",
+    "statusReviving": "复兴中",
+    "statusExtinct": "已消失",
+    "protectionLevel": "保护级别",
+    "selectLevel": "请选择级别",
+    "levelNational": "国家级非遗",
+    "levelProvincial": "省级非遗",
+    "levelMunicipal": "市级非遗",
+    "levelCounty": "县级非遗",
+    "levelNone": "暂无保护",
+    "lastHeldYear": "最近举办年份",
+    "lastHeldYearPlaceholder": "如：2024",
+    "participantScale": "参与规模",
+    "participantScalePlaceholder": "如：数百人、上万人",
+    "tags": "标签",
+    "tagsPlaceholder": "多个标签用顿号分隔，如：龙舟、端午、水上运动",
+    "previewTitle": "预览与提交",
+    "previewAliases": "别名",
+    "nextStep": "下一步",
+    "prevStep": "上一步",
+    "required": "*"
+  },
+  "subscription": {
+    "title": "订阅中心",
+    "description": "订阅您感兴趣的民俗内容，随时获取更新",
+    "loginToSubscribe": "请先登录后再使用订阅功能，获取您感兴趣的民俗内容更新。",
+    "selectType": "选择订阅类型",
+    "feed": "订阅",
+    "calendar": "日历",
+    "rssDesc": "在 RSS 阅读器中获取最新内容",
+    "icalDesc": "同步民俗活动到您的日历",
+    "selectScope": "选择订阅范围",
+    "filters": {
+      "latest": "最新更新",
+      "hot": "热门民俗",
+      "region": "按地区",
+      "solarTerm": "按节气",
+      "category": "按分类"
+    },
+    "selectProvince": "选择省份",
+    "allCities": "全部城市",
+    "selectSolarTerm": "选择节气",
+    "selectCategory": "选择分类",
+    "yourLink": "您的订阅链接",
+    "copy": "复制",
+    "copied": "已复制",
+    "linkCopied": "链接已复制到剪贴板",
+    "howToUse": "使用说明",
+    "rssInstructions": "复制上方链接，粘贴到您喜欢的 RSS 阅读器中：",
+    "icalInstructions": "复制上方链接，添加到您的日历应用中订阅：",
+    "addToCalendar": "添加到日历",
+    "downloadIcs": "下载日历文件",
+    "subscribeRegion": "订阅该地区日历",
+    "subscribeSolarTerm": "订阅该节气日历"
+  }
+}

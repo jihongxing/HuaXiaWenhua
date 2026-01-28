@@ -1,0 +1,693 @@
+{
+  "app": {
+    "title": "Plataforma de Patrimonio Cultural Popular Chino",
+    "description": "Registrando microcultura, preservando tradiciones"
+  },
+  "nav": {
+    "home": "Inicio",
+    "explore": "Explorar",
+    "map": "Mapa",
+    "calendar": "Calendario Solar",
+    "subscribe": "Suscribirse",
+    "submit": "Enviar",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "logout": "Cerrar sesión",
+    "admin": "Admin",
+    "myEntries": "Mis entradas",
+    "myFavorites": "Mis favoritos",
+    "notifications": "Notificaciones",
+    "folkList": "Lista de costumbres"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "nickname": "Apodo",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginSuccess": "Inicio de sesión exitoso",
+    "registerSuccess": "Registro exitoso",
+    "logoutSuccess": "Sesión cerrada",
+    "resetPassword": "Restablecer contraseña",
+    "sendResetEmail": "Enviar correo de restablecimiento",
+    "newPassword": "Nueva contraseña",
+    "confirmNewPassword": "Confirmar nueva contraseña",
+    "loginToComment": "Inicia sesión para participar",
+    "loginNow": "Iniciar sesión ahora",
+    "resetSuccess": "¡Contraseña restablecida con éxito!",
+    "resetLinkInvalid": "El enlace de restablecimiento no es válido o ha expirado.",
+    "loginRequired": "Inicio de sesión requerido",
+    "loginToContribute": "Por favor inicia sesión para contribuir. Tu contribución ayuda a preservar la cultura popular china.",
+    "loginTitle": "Iniciar sesión",
+    "loginSubtitle": "Bienvenido de nuevo, continúa tu viaje de patrimonio cultural",
+    "registerTitle": "Crear Cuenta",
+    "registerSubtitle": "Comienza tu viaje de patrimonio cultural",
+    "rememberMe": "Recuérdame",
+    "loggingIn": "Iniciando sesión...",
+    "registering": "Registrando...",
+    "loginFailed": "Error al iniciar sesión, verifica tu teléfono y contraseña",
+    "registerFailed": "Error al registrarse, inténtalo de nuevo más tarde",
+    "passwordMismatch": "Las contraseñas no coinciden",
+    "phonePlaceholder": "Ingresa número de teléfono",
+    "passwordPlaceholder": "Ingresa contraseña",
+    "confirmPasswordPlaceholder": "Ingresa contraseña nuevamente",
+    "nicknamePlaceholder": "Ingresa apodo",
+    "passwordMinLength": "Al menos 6 caracteres",
+    "agreeTerms": "He leído y acepto",
+    "userAgreement": "Acuerdo de Usuario",
+    "and": "y",
+    "privacyPolicy": "Política de Privacidad",
+    "backToHome": "Volver al Inicio",
+    "registerNow": "Registrarse Ahora",
+    "loginNowLink": "Iniciar Sesión Ahora",
+    "brandingTitle": "Preservar la Cultura Popular",
+    "brandingSubtitle": "Registra cada historia popular, protege las raíces culturales chinas",
+    "brandingFeature1": "Enciclopedia Popular Rica",
+    "brandingFeature1Desc": "Reuniendo conocimiento de cultura popular de toda China",
+    "brandingFeature2": "Mapa de Cultura Regional",
+    "brandingFeature2Desc": "Explora costumbres únicas de diferentes regiones",
+    "brandingFeature3": "Plataforma Comunitaria",
+    "brandingFeature3Desc": "Todos son herederos culturales",
+    "registerBrandingTitle": "Únete a Nosotros",
+    "registerBrandingSubtitle": "Conviértete en heredero cultural, protege la cultura popular china juntos",
+    "registerFeature1": "Registra Historias Populares",
+    "registerFeature1Desc": "Comparte tu conocimiento de cultura popular",
+    "registerFeature2": "Interacción Comunitaria",
+    "registerFeature2Desc": "Intercambia con otros entusiastas de la cultura",
+    "registerFeature3": "Reconocimiento de Logros",
+    "registerFeature3Desc": "Más contribuciones, nivel más alto",
+    "copyright": "© 2026 Plataforma de Patrimonio Cultural Popular HuaXia"
+  },
+  "entry": {
+    "title": "Título",
+    "summary": "Resumen",
+    "solarTerm": "Término solar",
+    "region": "Región",
+    "category": "Categoría",
+    "description": "Descripción",
+    "process": "Proceso",
+    "culturalMeaning": "Significado cultural",
+    "historicalOrigin": "Origen histórico",
+    "relatedLegends": "Leyendas relacionadas",
+    "taboos": "Tabúes",
+    "sources": "Fuentes",
+    "heritageStatus": "Estado del patrimonio",
+    "viewCount": "Vistas",
+    "upvote": "Útil",
+    "downvote": "No útil",
+    "approvalRate": "Tasa de aprobación",
+    "heatScore": "Popularidad",
+    "favorite": "Favorito",
+    "favorited": "En favoritos",
+    "share": "Compartir",
+    "report": "Reportar",
+    "edit": "Editar",
+    "submit": "Enviar",
+    "saveDraft": "Guardar borrador",
+    "createEntry": "Crear entrada",
+    "editEntry": "Editar entrada",
+    "editSummary": "Resumen de edición",
+    "aliases": "Alias",
+    "alsoKnownAs": "También conocido como",
+    "lunarDate": "Fecha lunar",
+    "duration": "Duración",
+    "frequency": "Frecuencia",
+    "specificLocation": "Ubicación específica",
+    "lastHeldYear": "Último año celebrado",
+    "participantScale": "Escala de participantes",
+    "protectionLevel": "Nivel de protección",
+    "coverImage": "Imagen de portada",
+    "mediaGallery": "Fotos y videos",
+    "tags": "Etiquetas",
+    "statistics": "Estadísticas",
+    "detailIntro": "Introducción detallada",
+    "noDetailIntro": "Sin introducción detallada",
+    "noCulturalMeaning": "Sin significado cultural disponible",
+    "noHistoricalOrigin": "Sin origen histórico disponible",
+    "comments": "Comentarios",
+    "loadingComments": "Cargando comentarios...",
+    "iKnowThis": "Conozco esta costumbre",
+    "contributor": "Contribuidor",
+    "contributions": "Contribuciones",
+    "items": "elementos",
+    "publishedAt": "Publicado el",
+    "notExist": "La entrada no existe o ha sido eliminada",
+    "backToList": "Volver a la lista",
+    "linkCopied": "Enlace copiado",
+    "submitSuccess": "Enviado con éxito, pendiente de revisión",
+    "submitFailed": "Error al enviar, inténtalo de nuevo",
+    "updateSuccess": "Actualizado con éxito, pendiente de revisión",
+    "updateFailed": "Error al actualizar, inténtalo de nuevo",
+    "submitting": "Enviando...",
+    "submitEntry": "Enviar entrada",
+    "submitNotice": "Aviso de envío",
+    "submitNoticeDesc": "Tu envío entrará en la cola de revisión y se mostrará públicamente después de la aprobación."
+  },
+  "heritageStatus": {
+    "active": "Activo",
+    "endangered": "En peligro",
+    "extinct": "Extinto",
+    "reviving": "Reviviendo",
+    "unknown": "Desconocido"
+  },
+  "protectionLevel": {
+    "national": "Nacional",
+    "provincial": "Provincial",
+    "city": "Ciudad",
+    "county": "Condado",
+    "none": "Sin clasificar"
+  },
+  "report": {
+    "title": "Reportar contenido",
+    "reason": "Razón del reporte",
+    "selectReason": "Selecciona una razón",
+    "inaccurate": "Contenido inexacto",
+    "inappropriate": "Contenido inapropiado",
+    "spam": "Spam",
+    "copyright": "Violación de derechos",
+    "other": "Otro",
+    "description": "Descripción (opcional)",
+    "descPlaceholder": "Describe el problema...",
+    "submitReport": "Enviar reporte",
+    "submitted": "Reporte enviado"
+  },
+  "search": {
+    "placeholder": "Buscar costumbres populares...",
+    "noResults": "Sin resultados",
+    "filters": "Filtros",
+    "sortBy": "Ordenar por",
+    "sortOptions": {
+      "heat": "Popularidad",
+      "approval": "Aprobación",
+      "newest": "Más reciente",
+      "views": "Vistas"
+    },
+    "clearFilters": "Limpiar filtros",
+    "found": "Encontrados",
+    "records": "registros",
+    "filterEnabled": "Habilitado",
+    "solarTermFilter": "Filtro de término solar",
+    "regionFilter": "Filtro de región",
+    "categoryFilter": "Filtro de categoría",
+    "statusFilter": "Filtro de estado",
+    "tryAdjust": "Intenta ajustar los filtros",
+    "beFirstContributor": "Sé el primer contribuidor"
+  },
+  "comment": {
+    "placeholder": "Escribe tu comentario...",
+    "submit": "Publicar comentario",
+    "reply": "Responder",
+    "delete": "Eliminar",
+    "like": "Me gusta",
+    "noComments": "Sin comentarios",
+    "beFirst": "Sé el primero en comentar"
+  },
+  "user": {
+    "profile": "Perfil",
+    "editProfile": "Editar Perfil",
+    "changePassword": "Cambiar Contraseña",
+    "currentPassword": "Contraseña Actual",
+    "newPassword": "Nueva Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "bio": "Biografía",
+    "noBio": "Sin biografía",
+    "hometown": "Ciudad Natal",
+    "level": "Nivel",
+    "points": "Puntos",
+    "entryCount": "Entradas",
+    "editCount": "Ediciones",
+    "joinDate": "Fecha de Registro",
+    "myEntries": "Mis Entradas",
+    "myFavorites": "Mis Favoritos",
+    "notifications": "Notificaciones",
+    "allStatus": "Todos los Estados",
+    "pending": "Pendiente",
+    "approved": "Aprobado",
+    "rejected": "Rechazado",
+    "revision": "Necesita Revisión",
+    "noEntries": "Sin entradas",
+    "goContribute": "Contribuir Ahora",
+    "noFavorites": "Sin favoritos",
+    "goExplore": "Explorar Ahora",
+    "noNotifications": "Sin notificaciones",
+    "markAllRead": "Marcar Todo como Leído"
+  },
+  "notification": {
+    "title": "Notificaciones",
+    "markAllRead": "Marcar todo como leído",
+    "noNotifications": "Sin notificaciones",
+    "types": {
+      "entry_approved": "Entrada aprobada",
+      "entry_rejected": "Entrada rechazada",
+      "entry_revision": "Entrada necesita revisión",
+      "comment_reply": "Respuesta a comentario",
+      "comment_like": "Comentario gustado",
+      "system": "Notificación del sistema"
+    }
+  },
+  "admin": {
+    "dashboard": "Panel",
+    "reviews": "Revisiones",
+    "reports": "Reportes",
+    "users": "Usuarios",
+    "statistics": "Estadísticas",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "revision": "Solicitar revisión",
+    "pending": "Pendiente",
+    "processed": "Procesado",
+    "dismissed": "Descartado"
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "theme": "Tema",
+    "fontSize": "Tamaño de fuente",
+    "themes": {
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "fontSizes": {
+      "small": "Pequeño",
+      "normal": "Normal",
+      "large": "Grande",
+      "xlarge": "Extra grande"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "retry": "Reintentar",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "more": "Más",
+    "viewMore": "Ver más",
+    "back": "Volver",
+    "submit": "Enviar",
+    "success": "Éxito",
+    "failed": "Fallido",
+    "search": "Buscar",
+    "all": "Todo",
+    "none": "Ninguno",
+    "yes": "Sí",
+    "no": "No",
+    "close": "Cerrar",
+    "next": "Siguiente",
+    "prev": "Anterior",
+    "upload": "Subir",
+    "uploading": "Subiendo...",
+    "images": "Imágenes",
+    "videos": "Videos",
+    "noData": "Sin datos",
+    "contributeFolk": "Contribuir costumbre"
+  },
+  "stats": {
+    "entries": "Entradas populares",
+    "contributors": "Contribuidores",
+    "regions": "Regiones cubiertas"
+  },
+  "home": {
+    "currentSolarTerm": "Término solar actual",
+    "heroDesc": "Descubre memorias culturales olvidadas, registra costumbres únicas a nivel local.",
+    "exploreBtn": "Explorar",
+    "contributeBtn": "Contribuir",
+    "mapShort": "Explorar distribución regional",
+    "calendarShort": "Ver por términos solares",
+    "encyclopedia": "Enciclopedia popular",
+    "encyclopediaShort": "Navegar entradas completas",
+    "hotEntries": "Entradas populares",
+    "hotEntriesDesc": "Contenido más popular esta semana",
+    "noEntries": "Sin entradas populares",
+    "noEntriesDesc": "Sé el primero en registrar",
+    "beFirstContributor": "Sé el primer contribuidor",
+    "nearbyFolk": "Costumbres cerca de ti",
+    "nearbyFolkLocated": " costumbres populares",
+    "nearbyDesc": "Descubre la cultura local en tu área",
+    "nearbyDescDefault": "Explora tradiciones diversas",
+    "aboutTitle": "Sobre la plataforma",
+    "aboutDesc": "Plataforma dedicada a registrar costumbres populares de China.",
+    "feature1Title": "Enfoque micro",
+    "feature1Desc": "Registra costumbres únicas a nivel local",
+    "feature2Title": "Eje de términos solares",
+    "feature2Desc": "Usa 24 términos solares como línea de tiempo",
+    "feature3Title": "Impulsado por la comunidad",
+    "feature3Desc": "La gente local registra historias locales",
+    "ctaTitle": "Preservemos la cultura juntos",
+    "ctaDesc": "Cada costumbre merece ser registrada. Únete a nosotros.",
+    "joinNow": "Únete ahora"
+  },
+  "calendar": {
+    "title": "Calendario solar",
+    "solarTerms": "24 Términos solares",
+    "lunarFestivals": "Festivales lunares",
+    "relatedFolk": "Costumbres relacionadas",
+    "noRelatedFolk": "Sin costumbres registradas",
+    "beFirstRecord": "Sé el primero en registrar"
+  },
+  "map": {
+    "title": "Mapa de costumbres",
+    "selectProvince": "Selecciona una provincia",
+    "folkCount": "Cantidad de costumbres",
+    "viewAll": "Ver todo"
+  },
+  "media": {
+    "uploadImage": "Subir foto/video",
+    "uploadFirst": "Subir primera foto",
+    "noMedia": "Sin fotos o videos",
+    "deleteConfirm": "¿Seguro que quieres eliminar?",
+    "uploadFailed": "Error al subir",
+    "uploader": "Subido por"
+  },
+  "participation": {
+    "participated": "Participé",
+    "witnessed": "Lo presencié",
+    "heard": "Escuché sobre esto"
+  },
+  "footer": {
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "terms": "Términos",
+    "privacy": "Privacidad",
+    "copyright": "© 2024 Plataforma de Patrimonio Cultural Popular Chino",
+    "quickLinks": "Enlaces rápidos",
+    "help": "Ayuda"
+  },
+  "about": {
+    "title": "Acerca de HuaXia Weiguan",
+    "subtitle": "Una plataforma de bienestar público dedicada a registrar y preservar la cultura popular china",
+    "mission": {
+      "title": "Nuestra Misión",
+      "content": "La Plataforma de Patrimonio Cultural Popular HuaXia Weiguan es una plataforma de registro cultural de bienestar público dedicada a descubrir, documentar y preservar las microculturas populares de toda China. Creemos que cada pueblo y municipio tiene memorias culturales únicas que vale la pena registrar y transmitir. A través de la colaboración comunitaria, nuestro objetivo es construir una base de conocimientos completa, auténtica y continuamente actualizada de la cultura popular china."
+    },
+    "features": {
+      "title": "Características de la Plataforma",
+      "encyclopedia": { "title": "Enciclopedia Popular", "desc": "Colección completa de entradas de cultura popular que cubren festivales, artesanías tradicionales, creencias populares y más" },
+      "map": { "title": "Distribución Regional", "desc": "Visualiza la distribución de la cultura popular a través de mapas y explora las características culturales de diferentes regiones" },
+      "calendar": { "title": "Calendario de Términos Solares", "desc": "Usa los 24 términos solares como línea de tiempo para conectar actividades populares durante todo el año" },
+      "community": { "title": "Colaboración Comunitaria", "desc": "Mecanismo de contribución abierto donde todos pueden convertirse en registradores y herederos de la cultura popular" },
+      "subscription": { "title": "Servicio de Suscripción", "desc": "Soporte para suscripciones RSS e iCal para recibir actualizaciones del contenido que te interesa" },
+      "multilingual": { "title": "Soporte Multilingüe", "desc": "Soporte para chino, inglés, español, francés e hindi para compartir la cultura china con el mundo" }
+    },
+    "values": {
+      "title": "Valores Fundamentales",
+      "heritage": { "title": "Patrimonio", "desc": "Preservar las raíces culturales y dejar que las tradiciones continúen en tiempos modernos" },
+      "openness": { "title": "Apertura", "desc": "Colaboración abierta, todos participan, construir y compartir juntos" },
+      "accuracy": { "title": "Autenticidad", "desc": "Respetar los hechos y buscar la precisión del contenido" },
+      "sustainability": { "title": "Sostenibilidad", "desc": "Actualizaciones continuas para servir a la sociedad a largo plazo" }
+    },
+    "cta": {
+      "title": "Únete a Nosotros",
+      "desc": "Cada registro es una protección de la cultura, cada compartir es una contribución al patrimonio",
+      "register": "Registrarse Ahora",
+      "explore": "Comenzar a Explorar"
+    }
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Tienes preguntas o sugerencias? Nos encantaría escucharte",
+    "form": {
+      "title": "Enviar un Mensaje",
+      "name": "Tu Nombre",
+      "namePlaceholder": "Ingresa tu nombre",
+      "email": "Correo Electrónico",
+      "emailPlaceholder": "Ingresa tu correo",
+      "subject": "Asunto",
+      "subjectPlaceholder": "Selecciona un asunto",
+      "subjects": {
+        "feedback": "Sugerencia de Función",
+        "bug": "Reporte de Error",
+        "cooperation": "Consulta de Cooperación",
+        "other": "Otro"
+      },
+      "message": "Mensaje",
+      "messagePlaceholder": "Por favor describe tu pregunta o sugerencia en detalle...",
+      "submit": "Enviar Mensaje",
+      "success": "Mensaje Enviado",
+      "successDesc": "Gracias por tu comentario. Responderemos lo antes posible"
+    },
+    "methods": {
+      "title": "Otros Métodos de Contacto",
+      "email": { "title": "Correo Electrónico", "desc": "Respuesta en 24 horas en días hábiles" },
+      "wechat": { "title": "Cuenta Oficial de WeChat", "desc": "Sigue para las últimas actualizaciones" },
+      "weibo": { "title": "Weibo Oficial", "desc": "Plataforma de comunicación interactiva" }
+    },
+    "faq": {
+      "title": "Preguntas Frecuentes",
+      "q1": "¿Cómo envío contenido popular?",
+      "a1": "Después de registrarte e iniciar sesión, haz clic en el botón 'Enviar' en la barra de navegación y completa el formulario de información.",
+      "q2": "¿Los envíos necesitan revisión?",
+      "a2": "Sí, todos los envíos necesitan ser revisados para garantizar la precisión y adecuación del contenido.",
+      "q3": "¿Cómo edito contenido publicado?",
+      "a3": "Haz clic en el botón 'Editar' en la página de detalles de la entrada. Las ediciones también necesitan ser revisadas.",
+      "q4": "¿La plataforma es gratuita?",
+      "a4": "Sí, HuaXia Weiguan es una plataforma de bienestar público y todas las funciones son completamente gratuitas."
+    }
+  },
+  "terms": {
+    "title": "Términos de Servicio",
+    "lastUpdated": "Última Actualización",
+    "intro": "Bienvenido a la Plataforma de Patrimonio Cultural Popular HuaXia Weiguan. Por favor lee estos términos cuidadosamente antes de usar la plataforma. Al usar esta plataforma, aceptas cumplir con estos términos.",
+    "sections": {
+      "acceptance": {
+        "title": "Aceptación de Términos",
+        "content": "Al acceder o usar la plataforma HuaXia Weiguan, confirmas que has leído, entendido y aceptas estar sujeto a estos Términos de Servicio. Si no estás de acuerdo con estos términos, por favor no uses esta plataforma."
+      },
+      "services": {
+        "title": "Descripción del Servicio",
+        "content": "HuaXia Weiguan es una plataforma de bienestar público de registro y patrimonio de cultura popular que proporciona funciones como navegación, envío, comentarios y marcadores de contenido popular. Nos reservamos el derecho de modificar, suspender o terminar servicios en cualquier momento."
+      },
+      "account": {
+        "title": "Responsabilidad de la Cuenta",
+        "content": "Necesitas registrar una cuenta para usar ciertas funciones. Eres responsable de:\n• Proporcionar información de registro verdadera y precisa\n• Proteger la seguridad de la cuenta y no compartir contraseñas\n• Todas las actividades bajo tu cuenta\n• Notificarnos inmediatamente si tu cuenta está comprometida"
+      },
+      "content": {
+        "title": "Contenido del Usuario",
+        "content": "El contenido que publicas en la plataforma (incluyendo pero no limitado a texto, imágenes, videos) debe:\n• Ser verdadero, preciso y respetuoso de la cultura popular\n• No infringir los derechos de propiedad intelectual de otros\n• No contener contenido ilegal, dañino, obsceno, violento o inapropiado\n• No contener anuncios, spam o enlaces maliciosos"
+      },
+      "intellectual": {
+        "title": "Propiedad Intelectual",
+        "content": "El diseño, código, marcas registradas, etc. de la plataforma pertenecen a HuaXia Weiguan. Para el contenido original publicado por usuarios, los derechos de autor pertenecen a los usuarios, pero los usuarios otorgan a la plataforma una licencia no exclusiva para usar para exhibición, promoción y archivo."
+      },
+      "prohibited": {
+        "title": "Conducta Prohibida",
+        "content": "Al usar esta plataforma, no debes:\n• Publicar información falsa o engañosa\n• Hacerse pasar por otros o tergiversar identidad\n• Interferir con la operación normal de la plataforma\n• Intentar acceso no autorizado a sistemas\n• Recopilar información personal de otros usuarios\n• Participar en actividades ilegales"
+      },
+      "disclaimer": {
+        "title": "Descargo de Responsabilidad",
+        "content": "El contenido popular en la plataforma es contribuido por usuarios. Hacemos nuestro mejor esfuerzo para revisar pero no garantizamos precisión completa. Los usuarios deben juzgar la confiabilidad del contenido por sí mismos. No somos responsables de ninguna pérdida causada por usar el contenido de la plataforma."
+      },
+      "termination": {
+        "title": "Terminación de Cuenta",
+        "content": "Si violas estos términos, tenemos el derecho de suspender o terminar tu cuenta y eliminar tu contenido publicado sin previo aviso. También puedes solicitar cancelar tu cuenta en cualquier momento."
+      },
+      "changes": {
+        "title": "Cambios en los Términos",
+        "content": "Podemos actualizar estos Términos de Servicio de vez en cuando. Los cambios significativos serán notificados a través de anuncios de la plataforma o correo electrónico. El uso continuado de la plataforma indica aceptación de los términos actualizados."
+      },
+      "contact": {
+        "title": "Información de Contacto",
+        "content": "Si tienes alguna pregunta sobre estos términos, por favor contáctanos en:\nCorreo: legal@folklore.cn"
+      }
+    },
+    "footer": "Al usar esta plataforma, confirmas que has leído y aceptas todos los términos anteriores."
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "lastUpdated": "Última Actualización",
+    "intro": "La Plataforma de Patrimonio Cultural Popular HuaXia Weiguan (en adelante 'nosotros') valora altamente tu privacidad. Esta Política de Privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tu información personal.",
+    "dataTypesTitle": "Tipos de Información que Recopilamos",
+    "dataTypes": {
+      "personal": "Información Personal",
+      "personalDesc": "Número de teléfono, apodo, correo proporcionado durante el registro",
+      "device": "Información del Dispositivo",
+      "deviceDesc": "Tipo de navegador, sistema operativo, dirección IP, etc.",
+      "usage": "Datos de Uso",
+      "usageDesc": "Historial de navegación, historial de búsqueda, uso de funciones",
+      "content": "Contenido del Usuario",
+      "contentDesc": "Entradas populares, comentarios y otro contenido que publicas"
+    },
+    "sections": {
+      "collection": {
+        "title": "Recopilación de Información",
+        "content": "Recopilamos información a través de:\n• Información que proporcionas al registrarte\n• Datos generados cuando usas las funciones de la plataforma\n• Contenido y comentarios que envías activamente\n• Información técnica recopilada automáticamente (como cookies)"
+      },
+      "usage": {
+        "title": "Uso de Información",
+        "content": "Usamos la información recopilada para:\n• Proporcionar y mejorar los servicios de la plataforma\n• Personalizar tu experiencia\n• Enviar notificaciones y actualizaciones del servicio\n• Analizar tendencias de uso y optimizar funciones\n• Prevenir fraude y abuso"
+      },
+      "sharing": {
+        "title": "Compartir Información",
+        "content": "No vendemos tu información personal. Solo podemos compartir en los siguientes casos:\n• Con tu consentimiento explícito\n• Requerido por leyes y regulaciones\n• Necesario para proteger los derechos de la plataforma y usuarios\n• Cooperación con proveedores de servicios (sujeto a acuerdos de confidencialidad)"
+      },
+      "storage": {
+        "title": "Almacenamiento de Información",
+        "content": "Tu información se almacena en servidores seguros ubicados en China. Retenemos tu información por el período necesario para cumplir los propósitos de recopilación, a menos que la ley requiera un período de retención más largo."
+      },
+      "security": {
+        "title": "Seguridad de Información",
+        "content": "Tomamos varias medidas de seguridad para proteger tu información:\n• Cifrado de transmisión de datos (HTTPS)\n• Almacenamiento cifrado de contraseñas\n• Control de acceso\n• Auditorías de seguridad regulares\n• Capacitación de confidencialidad para empleados"
+      },
+      "rights": {
+        "title": "Tus Derechos",
+        "content": "Bajo la ley aplicable, tienes los siguientes derechos:\n• Acceder a tu información personal\n• Corregir información inexacta\n• Eliminar tu cuenta y datos\n• Exportar tus datos\n• Retirar consentimiento\n• Quejarte ante autoridades reguladoras"
+      },
+      "cookies": {
+        "title": "Uso de Cookies",
+        "content": "Usamos cookies y tecnologías similares para:\n• Mantener tu sesión iniciada\n• Recordar tus preferencias\n• Analizar el uso de la plataforma\n• Proporcionar experiencia personalizada\n\nPuedes gestionar las cookies a través de la configuración del navegador."
+      },
+      "children": {
+        "title": "Protección de Menores",
+        "content": "Esta plataforma no está destinada a niños menores de 14 años. Si descubrimos que hemos recopilado información personal de niños, la eliminaremos inmediatamente. Si eres padre y descubres que tu hijo nos ha proporcionado información, por favor contáctanos."
+      },
+      "changes": {
+        "title": "Cambios en la Política",
+        "content": "Podemos actualizar esta Política de Privacidad. Los cambios significativos serán notificados a través de anuncios de la plataforma o correo electrónico. Te recomendamos revisar esta política regularmente."
+      },
+      "contact": {
+        "title": "Contáctanos",
+        "content": "Si tienes alguna pregunta sobre esta Política de Privacidad o necesitas ejercer tus derechos, por favor contacta:\nCorreo: privacy@folklore.cn"
+      }
+    },
+    "yourRights": {
+      "title": "Tus Derechos de Datos",
+      "desc": "Respetamos tu control sobre los datos personales. Puedes ejercer los siguientes derechos en cualquier momento",
+      "access": "Acceder Datos",
+      "correct": "Corregir Datos",
+      "delete": "Eliminar Datos",
+      "export": "Exportar Datos",
+      "withdraw": "Retirar Consentimiento"
+    },
+    "footer": "Si tienes alguna pregunta relacionada con la privacidad, no dudes en contactarnos."
+  },
+  "error": {
+    "notFound": "Página no encontrada",
+    "unauthorized": "Por favor inicia sesión",
+    "forbidden": "Acceso denegado",
+    "serverError": "Error del servidor",
+    "networkError": "Error de red"
+  },
+  "filter": {
+    "sortBy": "Ordenar",
+    "sortByHeat": "Más popular",
+    "sortByNewest": "Más reciente",
+    "sortByApproval": "Tasa de aprobación"
+  },
+  "contribute": {
+    "heroSubtitle": "Registra las costumbres de tu tierra, hereda la cultura china",
+    "steps": {
+      "basicInfo": "Info Básica",
+      "timeLocation": "Tiempo y Lugar",
+      "detailContent": "Detalles",
+      "previewSubmit": "Vista Previa"
+    },
+    "basicInfoTitle": "Información Básica",
+    "folkName": "Nombre de la Costumbre",
+    "folkNamePlaceholder": "Ingresa el nombre, ej.: Carrera de Botes Dragón",
+    "aliases": "Alias (Opcional)",
+    "aliasesPlaceholder": "Separa múltiples alias con comas",
+    "category": "Categoría",
+    "selectCategory": "Selecciona una categoría",
+    "summary": "Resumen",
+    "summaryPlaceholder": "Breve descripción de esta costumbre (máx. 100 caracteres)",
+    "timeLocationTitle": "Tiempo y Ubicación",
+    "regionSelection": "Selección de Región",
+    "province": "Provincia/Región",
+    "selectProvince": "Selecciona provincia",
+    "city": "Ciudad/Prefectura",
+    "selectCity": "Selecciona ciudad",
+    "county": "Distrito/Condado",
+    "selectCounty": "Selecciona condado",
+    "specificLocation": "Ubicación Específica (Opcional)",
+    "specificLocationPlaceholder": "ej.: Pueblo XX, Templo XX, Plaza XX",
+    "timeInfo": "Información de Tiempo",
+    "solarTerm": "Término Solar",
+    "selectSolarTerm": "Selecciona término solar",
+    "lunarDate": "Fecha Lunar",
+    "lunarDatePlaceholder": "ej.: 1ro del 1er mes, 5to del 5to mes",
+    "duration": "Duración",
+    "durationPlaceholder": "ej.: 3 días, una semana",
+    "frequency": "Frecuencia",
+    "frequencyPlaceholder": "ej.: Una vez al año, cada tres años",
+    "detailContentTitle": "Contenido Detallado",
+    "description": "Descripción Detallada",
+    "descriptionPlaceholder": "Describe el contenido, proceso y formas de participación",
+    "culturalMeaning": "Significado Cultural",
+    "culturalMeaningPlaceholder": "La connotación cultural y significado de esta costumbre",
+    "historicalOrigin": "Origen Histórico",
+    "historicalOriginPlaceholder": "El origen y desarrollo histórico de esta costumbre",
+    "relatedLegends": "Leyendas Relacionadas",
+    "relatedLegendsPlaceholder": "Leyendas o historias relacionadas con esta costumbre",
+    "taboos": "Tabúes",
+    "taboosPlaceholder": "Tabúes a tener en cuenta al participar",
+    "heritageStatusSection": "Estado del Patrimonio",
+    "heritageStatus": "Estado del Patrimonio",
+    "selectStatus": "Selecciona estado",
+    "statusActive": "Patrimonio Activo",
+    "statusEndangered": "En Peligro",
+    "statusReviving": "Reviviendo",
+    "statusExtinct": "Extinto",
+    "protectionLevel": "Nivel de Protección",
+    "selectLevel": "Selecciona nivel",
+    "levelNational": "Patrimonio Nacional Intangible",
+    "levelProvincial": "Patrimonio Provincial Intangible",
+    "levelMunicipal": "Patrimonio Municipal Intangible",
+    "levelCounty": "Patrimonio de Condado Intangible",
+    "levelNone": "Sin Protección",
+    "lastHeldYear": "Último Año Celebrado",
+    "lastHeldYearPlaceholder": "ej.: 2024",
+    "participantScale": "Escala de Participantes",
+    "participantScalePlaceholder": "ej.: Cientos, decenas de miles",
+    "tags": "Etiquetas",
+    "tagsPlaceholder": "Separa múltiples etiquetas con comas",
+    "previewTitle": "Vista Previa y Envío",
+    "previewAliases": "Alias",
+    "nextStep": "Siguiente",
+    "prevStep": "Anterior",
+    "required": "*"
+  },
+  "subscription": {
+    "title": "Centro de Suscripción",
+    "description": "Suscríbete al contenido que te interesa y recibe actualizaciones",
+    "loginToSubscribe": "Por favor inicia sesión para usar la función de suscripción y recibir actualizaciones.",
+    "selectType": "Seleccionar tipo de suscripción",
+    "feed": "Feed",
+    "calendar": "Calendario",
+    "rssDesc": "Obtén contenido en tu lector RSS",
+    "icalDesc": "Sincroniza eventos con tu calendario",
+    "selectScope": "Seleccionar alcance",
+    "filters": {
+      "latest": "Últimas actualizaciones",
+      "hot": "Costumbres populares",
+      "region": "Por región",
+      "solarTerm": "Por término solar",
+      "category": "Por categoría"
+    },
+    "selectProvince": "Seleccionar provincia",
+    "allCities": "Todas las ciudades",
+    "selectSolarTerm": "Seleccionar término solar",
+    "selectCategory": "Seleccionar categoría",
+    "yourLink": "Tu enlace de suscripción",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "linkCopied": "Enlace copiado al portapapeles",
+    "howToUse": "Cómo usar",
+    "rssInstructions": "Copia el enlace y pégalo en tu lector RSS favorito:",
+    "icalInstructions": "Copia el enlace y agrégalo a tu aplicación de calendario:",
+    "addToCalendar": "Agregar al calendario",
+    "downloadIcs": "Descargar archivo de calendario",
+    "subscribeRegion": "Suscribirse al calendario de la región",
+    "subscribeSolarTerm": "Suscribirse al calendario del término solar"
+  }
+}

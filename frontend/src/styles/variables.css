@@ -1,0 +1,182 @@
+/* ========================================
+   华夏微观民俗文化传承平台 - CSS变量系统
+   基于 UI设计规范.md
+   ======================================== */
+
+:root {
+  /* ===== 品牌色 ===== */
+  --brand-primary: #C41E3A;
+  --brand-primary-light: #E85A71;
+  --brand-primary-dark: #9A1829;
+  
+  --brand-secondary: #D4A017;
+  --brand-secondary-light: #F0C75E;
+  --brand-secondary-dark: #A67C00;
+  
+  --brand-accent: #2E8B57;
+  --brand-accent-light: #5CB85C;
+  --brand-accent-dark: #1E5631;
+
+  /* ===== 字体系统 ===== */
+  --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-family-heading: "Noto Serif SC", Georgia, serif;
+  --font-family-mono: "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+
+  /* ===== 字号系统 ===== */
+  --font-size-base: 16px;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+
+  /* ===== 行高与字重 ===== */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ===== 间距系统 ===== */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+
+  /* ===== 圆角 ===== */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* ===== 过渡 ===== */
+  --transition-fast: 150ms;
+  --transition-normal: 200ms;
+  --transition-slow: 300ms;
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===== 明亮主题 ===== */
+:root, [data-theme="light"] {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F5F5F5;
+  --bg-tertiary: #EBEBEB;
+  --bg-elevated: #FFFFFF;
+  
+  --text-primary: #1A1A1A;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --text-disabled: #CCCCCC;
+  --text-inverse: #FFFFFF;
+  
+  --border-primary: #E0E0E0;
+  --border-secondary: #F0F0F0;
+  --border-focus: var(--brand-primary);
+  
+  --color-success: #52C41A;
+  --color-warning: #FAAD14;
+  --color-error: #FF4D4F;
+  --color-info: #1890FF;
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+  
+  --overlay-bg: rgba(0, 0, 0, 0.45);
+
+  /* 兼容旧变量名 */
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-border: var(--border-primary);
+  --color-primary: var(--brand-primary);
+  --color-primary-hover: var(--brand-primary-dark);
+}
+
+/* ===== 暗黑主题 ===== */
+[data-theme="dark"] {
+  --bg-primary: #141414;
+  --bg-secondary: #1F1F1F;
+  --bg-tertiary: #2A2A2A;
+  --bg-elevated: #262626;
+  
+  --text-primary: #F5F5F5;
+  --text-secondary: #A6A6A6;
+  --text-tertiary: #737373;
+  --text-disabled: #4D4D4D;
+  --text-inverse: #141414;
+  
+  --border-primary: #3D3D3D;
+  --border-secondary: #2A2A2A;
+  --border-focus: var(--brand-primary-light);
+  
+  --color-success: #73D13D;
+  --color-warning: #FFC53D;
+  --color-error: #FF7875;
+  --color-info: #40A9FF;
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.5);
+  
+  --overlay-bg: rgba(0, 0, 0, 0.65);
+
+  /* 兼容旧变量名 */
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-border: var(--border-primary);
+  --color-primary: var(--brand-primary-light);
+  --color-primary-hover: var(--brand-primary);
+}
+
+/* ===== 字号调整 ===== */
+html[data-font-size="small"] {
+  --font-size-base: 14px;
+  font-size: 14px;
+}
+
+html[data-font-size="normal"],
+html[data-font-size="medium"] {
+  --font-size-base: 16px;
+  font-size: 16px;
+}
+
+html[data-font-size="large"] {
+  --font-size-base: 18px;
+  font-size: 18px;
+}
+
+html[data-font-size="xlarge"] {
+  --font-size-base: 20px;
+  font-size: 20px;
+}
+
+/* ===== 节气主题色 ===== */
+:root {
+  --solar-spring: #73D13D;
+  --solar-summer: #FF7A45;
+  --solar-autumn: #FFC53D;
+  --solar-winter: #40A9FF;
+}
